@@ -90,9 +90,17 @@ handle neutron decay like others <br>
 remove assert() calls <br>
 add enum for mu- capture (vs. mu decay in flight)  <br>
 
-### v01_10_0 (svn rev r155)
+### v01_10_00 (svn rev r155)
 
 data member for sum of nimpw^2 entries for error calculations <br>
 fill NuChoice.impWgtSum2 from dk2nu.sumnimpwt2 <br>
 increase version numbers for Dk2Nu and NuChoice <br>
 Dk2Nu time unit in (ns), vs. User units in NuChoice (seconds) <br>
+
+
+### v01_10_01
+
+don't rely on overflow bit for determining time from proton to decay
+  apparently incorrectly set for many files
+  instead assume ancestor list is not truncated, or if it is at least
+  use the time to the point where it is truncated

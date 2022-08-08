@@ -100,7 +100,7 @@ Dk2Nu time unit in (ns), vs. User units in NuChoice (seconds) <br>
 
 ### v01_10_01
 
-don't rely on overflow bit for determining time from proton to decay
-  apparently incorrectly set for many files
-  instead assume ancestor list is not truncated, or if it is at least
-  use the time to the point where it is truncated
+don't rely on overflow bit for determining time from proton to decay<br>
+<nbsp><nbsp>  apparently incorrectly set for many files<br>
+<nbsp><nbsp>  instead assume ancestor list is not truncated, or if it is at least<br>
+<nbsp><nbsp>  use the time to the point where it is truncated<br>
